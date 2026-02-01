@@ -1,0 +1,1 @@
+export { VRMModel } from './VRMModel'
